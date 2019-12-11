@@ -13,15 +13,9 @@ The class supports the following methods:
 * ### derivative(): 
      returns the derivative of the monomial function
 
-***
-
-
 * ### equals(Monom): 
      returns true if for both Monoms the f(x) value is the same, for any x. When
      the coefficients deviate by less than 0.000001 they are evaluated as equal.
-
-***
-
 
 * ### copy():
      returns a deep copy of the monomial
