@@ -1,4 +1,4 @@
-## This class represents a Polynomial of the form (a1x^b1 + a2x^b2 + ... + anx^bn)
+### This class represents a Polynomial of the form (a1x^b1 + a2x^b2 + ... + anx^bn)
 
 ***
 
