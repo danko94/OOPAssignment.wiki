@@ -15,8 +15,7 @@ This class supports the following methods:
      These methods perform addition, multiplication and subtraction of Polynoms with Polynoms, respectively
 * ### double area(x0, x1, eps): 
       computes the area under the graph, above the x-axis (area below x-axis is
-      ignored), while x0 is the starting point, 
-     x1 the end point and eps the step size(RiemannIntegral)
+      ignored), while x0 is the starting point, x1 the end point and eps the step size(RiemannIntegral)
 * ### double root(x0, x1, eps): 
      returns the x-value of the real root, in the range bounded by x0 and x1, of
      the polynomial function in the, where eps is the range of the solution
