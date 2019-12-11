@@ -8,22 +8,22 @@ This class supports the following methods:
 * ### Constructor(String): 
      This constructor gets a string of the format “a1x^b1 + a2x^b2 + … +
      anx^bn” and builds a LinkedList of Monoms, throws exception when input is invalid.
-* ### add(Monom)/multiply(Monom): 
+* ### void add(Monom)/multiply(Monom): 
      These two methods perform addition and multiplication of
      Polynoms with Monoms, respectively
-* ### add(Polynom_able)/multiply(Polynom_able)/substract(Polynom_able): 
+* ### void add(Polynom_able)/multiply(Polynom_able)/substract(Polynom_able): 
      These methods perform addition, multiplication and subtraction of Polynoms with Polynoms, respectively
-*  ### area(x0, x1, eps): 
+*  ### double area(x0, x1, eps): 
       computes the area under the graph, above the x-axis (area below x-axis is
       ignored), while x0 is the starting point, x1 the end point and eps the step size(RiemannIntegral)
-*  ### root(x0, x1, eps): 
+*  ### double root(x0, x1, eps): 
      returns the x-value of the real root, in the range bounded by x0 and x1, of
      the polynomial function in the, where eps is the range of the solution
-*  ### copy(): 
+*  ### polynom_able copy(): 
      returns a deep copy of the Polynom
-*  ### isZero(): 
+*  ### boolean isZero(): 
      returns true is Polynom equals 0, false otherwise
-*  ### equals(Polynom_able): 
+*  ### boolean equals(obj): 
      returns true if for both Polynoms the f(x) value is the same, for any x* 
-*  ### derivative(): 
+*  ### polynom_able derivative(): 
      returns the derivative of the polynomial function
