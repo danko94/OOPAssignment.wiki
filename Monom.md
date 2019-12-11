@@ -6,11 +6,13 @@ The class supports the following methods:
 This constructor gets a string of the format “ax^b” and extracts the
 coefficient and the exponent, throws exception when input is invalid
 
-*###  add(Monom)/multiply(Monom): 
+* ###  add(Monom)/multiply(Monom): 
 These two methods perform addition and multiplication of
 Monoms, respectively
 
 * ### derivative(): 
+
+***
 returns the derivative of the monomial function
 
 * ### equals(Monom): 
