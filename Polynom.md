@@ -26,11 +26,11 @@ This class supports the following methods:
 * ### boolean equals(polynom_able): 
      returns true if for both Polynoms the f(x) value is the same, for any x* 
 * ### boolean equals(Object): 
-     when comparing polynomials:
+    1.  when comparing polynomials:
         returns true if for both Polynoms the f(x) value is the same, for any x*
-     when comparing to a monomial:
+    2.  when comparing to a monomial:
         returns true if the polynomial is in fact a monomial and the exact same as it is compared to
-     when comparing to a complex function:
+    3. when comparing to a complex function:
         returns true if the f(x) value is the same for both functions in the range [-50,50] (This solution is further
         explained on the complex function wiki page. 
 * ### polynom_able derivative(): 
