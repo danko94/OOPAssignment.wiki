@@ -55,5 +55,8 @@ Creates an empty complex function.
 * ### String toString()
      returns a string representing the complex function.
 
-* ### boolean equals(Object)
+* ### public boolean equals(Object)
+     In order to assure two functions equivalency, an equivalency must be obtained calculating the value at any value of 
+     x, unfortunately, this is impossible, since there are א real numbers.
+     Therefore, 100 functions values have been checked between [-50,50].
      returns true if a given object equals to the complex function, and false in any other case.
