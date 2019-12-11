@@ -32,6 +32,6 @@ This class supports the following methods:
         returns true if the polynomial is in fact a monomial and the exact same as it is compared to
     3. when comparing to a complex function:
         returns true if the f(x) value is the same for both functions in the range [-50,50] (This solution is further
-        explained on the complex function wiki page. 
+        explained on the complex function wiki page.) 
 * ### polynom_able derivative(): 
      returns the derivative of the polynomial function
